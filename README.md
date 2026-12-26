@@ -13,6 +13,7 @@ I build games, simulations, and tools. Here are some projects I personally made 
 | [**Pathfinding**](https://github.com/TreyvoPrime/Pathfinding) | JavaScript | Pathfinding visualization & experiments |
 | [**Sodarian-Website**](https://github.com/TreyvoPrime/Sodarian-Website) | HTML | Official website for the Cities: Skylines city, Sodaria |
 | [**Lua**](https://github.com/TreyvoPrime/Lua) | Lua | Lua scripting projects & experiments |
+| [**Murderous Puzzles (JavaFinal)**](https://github.com/el3ctric-mol3cul4r/JavaFinal) | Java | Group project (Alex Frieders, Treyvon Pearson, Alex Kaulfuss, Charlie Sanchez) |
 
 ---
 
