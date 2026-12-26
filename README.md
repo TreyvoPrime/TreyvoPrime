@@ -14,6 +14,7 @@ I build games, simulations, and tools. Here are some projects I personally made 
 | [**Sodarian-Website**](https://github.com/TreyvoPrime/Sodarian-Website) | HTML | Official website for the Cities: Skylines city, Sodaria |
 | [**Lua**](https://github.com/TreyvoPrime/Lua) | Lua | Lua scripting projects & experiments |
 | [**Murderous Puzzles (JavaFinal)**](https://github.com/el3ctric-mol3cul4r/JavaFinal) | Java | Group project (Alex Frieders, Treyvon Pearson, Alex Kaulfuss, Charlie Sanchez) |
+| [**2D Platformer (Godot)**](https://github.com/TreyvoPrime/2d-platformer-game-gadot-learning-gadot) | GDScript | First Godot 2D platformer project |
 
 ---
 
@@ -24,3 +25,4 @@ I build games, simulations, and tools. Here are some projects I personally made 
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![Lua](https://img.shields.io/badge/Lua-2C2D72?style=flat-square&logo=lua&logoColor=white)
+![Godot](https://img.shields.io/badge/Godot-478CBF?style=flat-square&logo=godotengine&logoColor=white)
