@@ -1,6 +1,6 @@
 # Hi, I'm Treyvon (`TreyvoPrime`)
 
-I build games, simulations, and web projects from scratch—hand-coded in **Python**, **Java**, **JavaScript**, **Lua**, and **HTML/CSS**.
+I build games, simulations, and tools. Here are some projects I personally made from scratch **Python**, **Java**, **JavaScript**, **Lua**, and **HTML/CSS**.
 
 ---
 
