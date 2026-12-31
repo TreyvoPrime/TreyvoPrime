@@ -6,13 +6,14 @@
 </a>
 
 <p>
-  I build games, simulations, and developer tools with
+  I build games, simulations, and developer tools from scratch with
   <strong>Python</strong>, <strong>Java</strong>, <strong>JavaScript</strong>,
   <strong>Lua</strong>, <strong>GDScript</strong>, and <strong>HTML/CSS</strong>.
 </p>
 
 <p>
   <img src="https://img.shields.io/github/followers/TreyvoPrime?label=Followers&style=for-the-badge&color=89B4FA&labelColor=1E1E2E" alt="Followers" />
+  <img src="https://komarev.com/ghpvc/?username=TreyvoPrime&label=Views&color=89B4FA&labelColor=1E1E2E&style=for-the-badge" alt="Profile Views" />
   <img src="https://img.shields.io/badge/Focus-Games%20%26%20Simulations-CBA6F7?style=for-the-badge&labelColor=1E1E2E" alt="Focus" />
   <img src="https://img.shields.io/badge/Goal-Minecraft%20Modding-A6E3A1?style=for-the-badge&labelColor=1E1E2E" alt="Goal" />
 </p>
@@ -24,6 +25,7 @@
 ### Currently
 - **Building** CLI tools & games in **Java** (using IntelliJ IDEA) on the road to **Minecraft modding**
 - **Exploring** **Godot 4** 2D game dev, pathfinding algorithms, and combat/economy simulations
+- **Style** Clean, hand-coded projects built to actually learn how things work under the hood
 
 ---
 
