@@ -65,7 +65,3 @@
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=TreyvoPrime&theme=catppuccin-mocha&hide_border=true&background=1E1E2E&ring=89B4FA&fire=CBA6F7&currStreakLabel=A6E3A1" alt="GitHub Streak" />
 </div>
-
-<div align="right">
-  <sub><img src="https://komarev.com/ghpvc/?username=TreyvoPrime&label=views&color=313244&labelColor=1E1E2E&style=flat-square" alt="Profile Views" /></sub>
-</div>
