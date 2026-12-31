@@ -45,8 +45,17 @@
 ---
 
 ### Languages & Tools
-- **Languages:** Python, Java, JavaScript, Lua, GDScript, HTML/CSS
-- **Tools:** IntelliJ IDEA, Godot 4, Git
+
+![Python](https://img.shields.io/badge/Python-21262D?style=flat-square&logo=python&logoColor=3776AB)
+![Java](https://img.shields.io/badge/Java-21262D?style=flat-square&logo=openjdk&logoColor=F89820)
+![JavaScript](https://img.shields.io/badge/JavaScript-21262D?style=flat-square&logo=javascript&logoColor=F7DF1E)
+![Lua](https://img.shields.io/badge/Lua-21262D?style=flat-square&logo=lua&logoColor=7B8CFF)
+![HTML5](https://img.shields.io/badge/HTML5-21262D?style=flat-square&logo=html5&logoColor=E34F26)
+![CSS](https://img.shields.io/badge/CSS-21262D?style=flat-square&logo=css&logoColor=A78BFA)
+
+![Godot](https://img.shields.io/badge/Godot-21262D?style=flat-square&logo=godotengine&logoColor=478CBF)
+![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-21262D?style=flat-square&logo=intellijidea&logoColor=FFFFFF)
+![Git](https://img.shields.io/badge/Git-21262D?style=flat-square&logo=git&logoColor=F05032)
 
 ---
 
