@@ -27,6 +27,7 @@
 
 ### Currently Working On
 - [**CONFLICT-OF-NATIONS-BATTLESIM**](https://github.com/TreyvoPrime/CONFLICT-OF-NATIONS-BATTLESIM) — `Java` • Conflict of Nations land battle simulator (in progress)
+
 ---
 
 ### Featured Hand-Coded Projects
@@ -46,3 +47,11 @@
 ### Languages & Tools
 - **Languages:** Python, Java, JavaScript, Lua, GDScript, HTML/CSS
 - **Tools:** IntelliJ IDEA, Godot 4, Git
+
+---
+
+### Contributions
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=TreyvoPrime&background=0D1117&hide_border=true&stroke=30363D&ring=58A6FF&fire=58A6FF&currStreakNum=E6EDF3&sideNums=E6EDF3&currStreakLabel=58A6FF&sideLabels=8B949E&dates=8B949E" alt="GitHub Streak" />
+</div>
