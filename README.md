@@ -24,6 +24,9 @@
 ### Currently
 - **Building** CLI tools & games in **Java** (using IntelliJ IDEA) on the road to **Minecraft modding**
 - **Exploring** **Godot 4** 2D game dev, pathfinding algorithms, and combat/economy simulations
+
+### Currently Working On
+- [**CONFLICT-OF-NATIONS-BATTLESIM**](https://github.com/TreyvoPrime/CONFLICT-OF-NATIONS-BATTLESIM) — `Java` • Conflict of Nations land battle simulator (in progress)
 ---
 
 ### Featured Hand-Coded Projects
