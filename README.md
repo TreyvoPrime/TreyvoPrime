@@ -63,10 +63,5 @@
 ### GitHub Stats
 
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=TreyvoPrime&show_icons=true&theme=catppuccin_mocha&hide_border=true&bg_color=1E1E2E&title_color=89B4FA&icon_color=CBA6F7" alt="TreyvoPrime GitHub Stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TreyvoPrime&layout=compact&theme=catppuccin_mocha&hide_border=true&bg_color=1E1E2E&title_color=89B4FA" alt="Top Languages" />
-</div>
-
-<div align="center">
   <img src="https://streak-stats.demolab.com?user=TreyvoPrime&theme=catppuccin-mocha&hide_border=true&background=1E1E2E&ring=89B4FA&fire=CBA6F7&currStreakLabel=A6E3A1" alt="GitHub Streak" />
 </div>
