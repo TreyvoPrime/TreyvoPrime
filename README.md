@@ -6,7 +6,7 @@
 </a>
 
 <p>
-  I build games, simulations, and developer tools from scratch with
+  I build games, simulations, and developer tools with
   <strong>Python</strong>, <strong>Java</strong>, <strong>JavaScript</strong>,
   <strong>Lua</strong>, <strong>GDScript</strong>, and <strong>HTML/CSS</strong>.
 </p>
