@@ -49,6 +49,7 @@
 ![JavaScript](https://img.shields.io/badge/JavaScript-1E1E2E?style=for-the-badge&logo=javascript&logoColor=F9E2AF)
 ![HTML5](https://img.shields.io/badge/HTML5-1E1E2E?style=for-the-badge&logo=html5&logoColor=F38BA8)
 ![CSS3](https://img.shields.io/badge/CSS3-1E1E2E?style=for-the-badge&logo=css3&logoColor=89B4FA)
+<br />
 ![Lua](https://img.shields.io/badge/Lua-1E1E2E?style=for-the-badge&logo=lua&logoColor=CBA6F7)
 ![Godot](https://img.shields.io/badge/Godot-1E1E2E?style=for-the-badge&logo=godotengine&logoColor=89B4FA)
 ![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-1E1E2E?style=for-the-badge&logo=intellijidea&logoColor=CBA6F7)
