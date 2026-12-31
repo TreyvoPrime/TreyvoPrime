@@ -44,26 +44,5 @@
 ---
 
 ### Languages & Tools
-
-<div align="center">
-
-![Python](https://img.shields.io/badge/Python-1E1E2E?style=for-the-badge&logo=python&logoColor=89B4FA)
-![Java](https://img.shields.io/badge/Java-1E1E2E?style=for-the-badge&logo=openjdk&logoColor=FAB387)
-![JavaScript](https://img.shields.io/badge/JavaScript-1E1E2E?style=for-the-badge&logo=javascript&logoColor=F9E2AF)
-![HTML5](https://img.shields.io/badge/HTML5-1E1E2E?style=for-the-badge&logo=html5&logoColor=F38BA8)
-![CSS3](https://img.shields.io/badge/CSS3-1E1E2E?style=for-the-badge&logo=css3&logoColor=89B4FA)
-<br />
-![Lua](https://img.shields.io/badge/Lua-1E1E2E?style=for-the-badge&logo=lua&logoColor=CBA6F7)
-![Godot](https://img.shields.io/badge/Godot-1E1E2E?style=for-the-badge&logo=godotengine&logoColor=89B4FA)
-![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-1E1E2E?style=for-the-badge&logo=intellijidea&logoColor=CBA6F7)
-![Git](https://img.shields.io/badge/Git-1E1E2E?style=for-the-badge&logo=git&logoColor=F38BA8)
-
-</div>
-
----
-
-### GitHub Stats
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=TreyvoPrime&theme=catppuccin-mocha&hide_border=true&background=1E1E2E&ring=89B4FA&fire=CBA6F7&currStreakLabel=A6E3A1" alt="GitHub Streak" />
-</div>
+- **Languages:** Python, Java, JavaScript, Lua, GDScript, HTML/CSS
+- **Tools:** IntelliJ IDEA, Godot 4, Git
