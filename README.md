@@ -2,7 +2,7 @@
 
 <!-- Animated Typing Header -->
 <a href="https://github.com/TreyvoPrime">
-  <img src="https://readme-typing-svg.demolab.com?font=Courier+Prime&weight=700&size=32&pause=1400&color=89B4FA&center=true&vCenter=true&width=680&lines=Hi%2C+I'm+Treyvon+(TreyvoPrime);Games%2C+Simulations+%26+Tools;Learning+Java+%E2%86%92+Minecraft+Modding" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Courier+Prime&weight=700&size=32&pause=1400&color=89B4FA&center=true&vCenter=true&width=680&lines=Hi%2C+I'm+Treyvon+(TreyvoPrime)" alt="Typing SVG" />
 </a>
 
 <p>
@@ -24,6 +24,8 @@
 ### Currently
 - **Building** CLI tools & games in **Java** (using IntelliJ IDEA) on the road to **Minecraft modding**
 - **Exploring** **Godot 4** 2D game dev, pathfinding algorithms, and combat/economy simulations
+- **Style** Clean, hand-coded projects built to actually learn how things work under the hood
+
 ---
 
 ### Featured Hand-Coded Projects
