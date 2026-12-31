@@ -24,7 +24,6 @@
 ### Currently
 - **Building** CLI tools & games in **Java** (using IntelliJ IDEA) on the road to **Minecraft modding**
 - **Exploring** **Godot 4** 2D game dev, pathfinding algorithms, and combat/economy simulations
-- **Style** Clean, hand-coded projects built to actually learn how things work under the hood
 
 ---
 
