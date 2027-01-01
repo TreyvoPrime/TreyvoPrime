@@ -65,5 +65,5 @@
 ### Contributions
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=TreyvoPrime&background=0D1117&hide_border=true&stroke=30363D&ring=58A6FF&fire=58A6FF&currStreakNum=E6EDF3&sideNums=E6EDF3&currStreakLabel=58A6FF&sideLabels=8B949E&dates=8B949E" alt="GitHub Streak" />
+  <img src="./assets/streak.svg" alt="GitHub Streak" />
 </div>

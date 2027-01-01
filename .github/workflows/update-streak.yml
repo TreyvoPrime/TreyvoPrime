@@ -1,0 +1,40 @@
+name: Update GitHub Streak SVG
+
+on:
+  schedule:
+    - cron: '0 * * * *' # Every hour
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths-ignore:
+      - 'assets/streak.svg'
+
+permissions:
+  contents: write
+
+jobs:
+  update-streak:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Fetch latest streak SVG
+        run: |
+          mkdir -p assets
+          curl -fsSL "https://streak-stats.demolab.com?user=TreyvoPrime&background=0D1117&hide_border=true&stroke=30363D&ring=58A6FF&fire=58A6FF&currStreakNum=E6EDF3&sideNums=E6EDF3&currStreakLabel=58A6FF&sideLabels=8B949E&dates=8B949E" -o assets/streak.svg.tmp
+          grep -q "<svg" assets/streak.svg.tmp
+          mv assets/streak.svg.tmp assets/streak.svg
+
+      - name: Commit and push if changed
+        run: |
+          if git diff --quiet assets/streak.svg && [ -n "$(git ls-files assets/streak.svg)" ]; then
+            echo "No changes to assets/streak.svg"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/streak.svg
+          git commit -m "chore: update GitHub streak SVG"
+          git push
